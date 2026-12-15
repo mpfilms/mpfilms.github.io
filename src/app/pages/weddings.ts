@@ -17,7 +17,8 @@ import { faqLd, serviceLd } from '../seo.service';
   template: `
     <app-layout [lang]="lang" [page]="'weddings'">
       <app-hero [eyebrow]="t.weddings.eyebrow" [title]="t.weddings.h1" [lead]="t.weddings.lead"
-                [poster]="media.weddings.poster" [posterAlt]="media.weddings.alt" [video]="media.weddings.video">
+                [poster]="media.weddings.poster" [posterAlt]="media.weddings.alt" [video]="media.weddings.video"
+                [stackOnMobile]="true" mobilePosition="45% center">
         <a [routerLink]="link('weddings')" fragment="packages" class="btn-light">{{ t.weddings.packagesTitle }}</a>
         <a [routerLink]="link('contact')" class="btn-line-light">{{ t.common.requestProposal }}</a>
       </app-hero>
