@@ -18,7 +18,7 @@ interface NavItem {
     <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur border-b border-ink/5">
       <div class="mx-auto max-w-6xl px-6 h-20 flex items-center justify-between gap-6">
         <a [routerLink]="homeLink()" class="flex items-center gap-3 shrink-0">
-          <img src="/assets/logo/mpfilms-logo-black.png" alt="MP Films" width="40" height="47" class="h-11 w-auto" />
+          <img src="/assets/logo/mpfilms-logo-black.svg" alt="MP Films" width="40" height="47" class="h-11 w-auto" />
           <span class="hidden sm:inline text-[11px] tracking-[0.35em] uppercase">{{ worldName() }}</span>
         </a>
 
@@ -54,7 +54,7 @@ interface NavItem {
     <footer class="bg-ink text-cream mt-0">
       <div class="mx-auto max-w-6xl px-6 py-16 grid gap-12 md:grid-cols-4">
         <div class="space-y-4">
-          <img src="/assets/logo/mpfilms-logo-white.png" alt="MP Films" width="56" height="65" class="h-16 w-auto" loading="lazy" />
+          <img src="/assets/logo/mpfilms-logo-cream.svg" alt="MP Films" width="56" height="65" class="h-16 w-auto" loading="lazy" />
           <p class="font-serif italic text-lg">{{ t().footer.tagline }}</p>
           <p class="text-sm text-cream/60">{{ t().footer.based }}</p>
         </div>
